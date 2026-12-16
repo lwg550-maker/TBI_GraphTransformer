@@ -1,0 +1,113 @@
+{
+  "organs": [
+    "neuro",
+    "cardiac",
+    "respiratory",
+    "renal",
+    "hepatic",
+    "coagulation",
+    "metabolic",
+    "hematology",
+    "temperature"
+  ],
+  "edges": [
+    [
+      "cardiac",
+      "renal"
+    ],
+    [
+      "cardiac",
+      "respiratory"
+    ],
+    [
+      "cardiac",
+      "hepatic"
+    ],
+    [
+      "cardiac",
+      "neuro"
+    ],
+    [
+      "respiratory",
+      "renal"
+    ],
+    [
+      "respiratory",
+      "neuro"
+    ],
+    [
+      "hepatic",
+      "renal"
+    ],
+    [
+      "hepatic",
+      "coagulation"
+    ],
+    [
+      "renal",
+      "coagulation"
+    ],
+    [
+      "metabolic",
+      "renal"
+    ],
+    [
+      "metabolic",
+      "respiratory"
+    ],
+    [
+      "metabolic",
+      "cardiac"
+    ],
+    [
+      "metabolic",
+      "hematology"
+    ],
+    [
+      "metabolic",
+      "temperature"
+    ]
+  ],
+  "token_to_organ": {
+    "obs:albumin:g/dL": "hepatic",
+    "obs:alt:IU/L": "hepatic",
+    "obs:anion_gap:mEq/L": "metabolic",
+    "obs:aptt:s": "coagulation",
+    "obs:ast:IU/L": "hepatic",
+    "obs:bicarbonate:mEq/L": "metabolic",
+    "obs:bilirubin_total:mg/dL": "hepatic",
+    "obs:bun:mg/dL": "renal",
+    "obs:calcium:mg/dL": "metabolic",
+    "obs:chloride:mEq/L": "metabolic",
+    "obs:creatinine:mg/dL": "renal",
+    "obs:dbp:mmHg": "cardiac",
+    "obs:fio2:%": "respiratory",
+    "obs:gcs_eye:score": "neuro",
+    "obs:gcs_motor:score": "neuro",
+    "obs:gcs_verbal:score": "neuro",
+    "obs:glucose:mg/dL": "metabolic",
+    "obs:heart_rate:bpm": "cardiac",
+    "obs:hematocrit:%": "hematology",
+    "obs:hemoglobin:g/dL": "hematology",
+    "obs:inr:ratio": "coagulation",
+    "obs:lactate:mmol/L": "cardiac",
+    "obs:magnesium:mg/dL": "metabolic",
+    "obs:map:mmHg": "cardiac",
+    "obs:paco2:mmHg": "respiratory",
+    "obs:pao2:mmHg": "respiratory",
+    "obs:peep:cmH2O": "respiratory",
+    "obs:ph:pH": "metabolic",
+    "obs:phosphate:mg/dL": "metabolic",
+    "obs:platelet:K/uL": "coagulation",
+    "obs:potassium:mEq/L": "renal",
+    "obs:respiratory_rate:/min": "respiratory",
+    "obs:respiratory_rate_total:/min": "respiratory",
+    "obs:sbp:mmHg": "cardiac",
+    "obs:sodium:mEq/L": "metabolic",
+    "obs:spo2:%": "respiratory",
+    "obs:temperature_c:°C": "temperature",
+    "obs:tidal_volume:mL": "respiratory",
+    "obs:urine_output:mL": "renal",
+    "obs:wbc:K/uL": "hematology"
+  }
+}

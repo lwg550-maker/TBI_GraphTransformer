@@ -1,0 +1,79 @@
+{
+  "procedure:extubation": {
+    "mimic_concept": "procedure:extubation",
+    "mimic_source": "procedureevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_procedure_with_documented_action",
+    "eicu_source": "note",
+    "eicu_occurrence": "noteOffset",
+    "eicu_availability": "noteEnteredOffset",
+    "eicu_rule": "typed structured procedure note with performed-event evidence"
+  },
+  "procedure:intubation": {
+    "mimic_concept": "procedure:intubation",
+    "mimic_source": "procedureevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_procedure_with_documented_action",
+    "eicu_source": "note",
+    "eicu_occurrence": "noteOffset",
+    "eicu_availability": "noteEnteredOffset",
+    "eicu_rule": "typed structured procedure note with performed-event evidence"
+  },
+  "procedure:invasive_ventilation_order:start": {
+    "mimic_concept": "procedure:invasive_ventilation_order:start",
+    "mimic_source": "procedureevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_procedure_with_documented_action",
+    "eicu_source": "respiratoryCare",
+    "eicu_occurrence": "ventStartOffset/ventEndOffset/priorVentEndOffset",
+    "eicu_availability": "respCareStatusOffset",
+    "eicu_rule": "invasive airway; earlier invasive start must identify any historical stop"
+  },
+  "procedure:invasive_ventilation_order:stop": {
+    "mimic_concept": "procedure:invasive_ventilation_order:stop",
+    "mimic_source": "procedureevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_procedure_with_documented_action",
+    "eicu_source": "respiratoryCare",
+    "eicu_occurrence": "ventStartOffset/ventEndOffset/priorVentEndOffset",
+    "eicu_availability": "respCareStatusOffset",
+    "eicu_rule": "invasive airway; earlier invasive start must identify any historical stop"
+  },
+  "therapy:antiepileptic_any:dose_unquantified": {
+    "mimic_concept": "therapy:antiepileptic_any:dose_unquantified",
+    "mimic_source": "inputevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_administered_positive_amount",
+    "eicu_source": "intakeOutput",
+    "eicu_occurrence": "intakeOutputOffset",
+    "eicu_availability": "intakeOutputEntryOffset",
+    "eicu_rule": "explicit discrete administration label and positive intake; exact drug mass unavailable"
+  },
+  "therapy:osmotherapy_any:dose:mL": {
+    "mimic_concept": "therapy:osmotherapy_any:dose:mL",
+    "mimic_source": "inputevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_administered_positive_amount",
+    "eicu_source": "intakeOutput",
+    "eicu_occurrence": "intakeOutputOffset",
+    "eicu_availability": "intakeOutputEntryOffset",
+    "eicu_rule": "positive row-level mL with explicit 3% sodium chloride"
+  },
+  "therapy:transfusion_any:dose:mL": {
+    "mimic_concept": "therapy:transfusion_any:dose:mL",
+    "mimic_source": "inputevents",
+    "mimic_occurrence": "starttime/endtime",
+    "mimic_available": "storetime",
+    "mimic_rule": "registry_administered_positive_amount",
+    "eicu_source": "intakeOutput",
+    "eicu_occurrence": "intakeOutputOffset",
+    "eicu_availability": "intakeOutputEntryOffset",
+    "eicu_rule": "positive row-level mL of a MIMIC-matched named blood component"
+  }
+}

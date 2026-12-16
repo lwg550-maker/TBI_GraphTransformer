@@ -1,0 +1,116 @@
+{
+  "M1": {
+    "seed": 20260926,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "batch": {
+      "max_batch_size": 16,
+      "max_padded_tokens": 2048,
+      "singleton_above": 768
+    },
+    "offset_epoch": 0,
+    "arm": "baseline",
+    "event_loss_weights": {
+      "occurrence": 1.0,
+      "last_value": 0.25,
+      "abnormal_proportion": 0.25
+    },
+    "mortality_weight": 0.1,
+    "initialization": "shared weights and all heads freshly initialized in paired graph RNG order; empty AdamW state",
+    "selection": "minimum fixed validation_event_loss; earliest on ties",
+    "validation_seed": 20260926,
+    "checkpoint_interval": 512,
+    "epochs": 10,
+    "scaling_sha256": "49b0afc458f6e4e879ee25b2e2823a4120ae2a0476abc33b2bf8de61b54c0a65",
+    "directory": "event_transformer_scratch_matched_600h",
+    "original_source_sha256": {
+      "train_scratch.py": "5adf625a8bdb559989cec4c792f438df1a2995178a36ae38f851fc6832d40a70",
+      "estimate_scaling.py": "a6384112a469323801363c913b7a0fd724c6b529eee64e4a3bda178b67793378",
+      "periodic_view.py": "988cdd0d6d6b40dbd5113c259a2dea0f617ab8b2289c8f9a117abfcdf3648d7d",
+      "aux_train.py": "d90b557a806d885991e21a8f1306a66bebed4f00c79ab9640825a16b91d98dda",
+      "gnn.py": "464fda06308325db945cdae051976044df54997c360ade3cdb0e433e126ab422",
+      "reference_train.py": "e8e278d2a5efebf3984bba94d98c11bad55a545852963edc06fd1f4ec2b0deb2",
+      "compare_runs.py": "dcdc42d17ae286bada5b9ff196818b34df8ee7bea029d897fcedd7a3e0e59278"
+    },
+    "selected_epoch": 8,
+    "encoder_sha256": "7302d666ff8c168a4a3e354d5b67385449fdef716ac4ef2bb5737e5304166972"
+  },
+  "M2": {
+    "seed": 20260926,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "batch": {
+      "max_batch_size": 16,
+      "max_padded_tokens": 2048,
+      "singleton_above": 768
+    },
+    "offset_epoch": 0,
+    "arm": "organ_attention_gnn",
+    "event_loss_weights": {
+      "occurrence": 1.0,
+      "last_value": 0.25,
+      "abnormal_proportion": 0.25
+    },
+    "mortality_weight": 0.1,
+    "initialization": "shared weights and all heads freshly initialized in paired graph RNG order; empty AdamW state",
+    "selection": "minimum fixed validation_event_loss; earliest on ties",
+    "validation_seed": 20260926,
+    "checkpoint_interval": 512,
+    "epochs": 10,
+    "scaling_sha256": "49b0afc458f6e4e879ee25b2e2823a4120ae2a0476abc33b2bf8de61b54c0a65",
+    "directory": "organ_attention_gnn_scratch_matched_600h",
+    "original_source_sha256": {
+      "train_scratch.py": "5b3e7abbf66b83a33404e2272185fa81af4c5fda9c1b781f1da97f38adeb5509",
+      "estimate_scaling.py": "a6384112a469323801363c913b7a0fd724c6b529eee64e4a3bda178b67793378",
+      "periodic_view.py": "988cdd0d6d6b40dbd5113c259a2dea0f617ab8b2289c8f9a117abfcdf3648d7d",
+      "aux_train.py": "d90b557a806d885991e21a8f1306a66bebed4f00c79ab9640825a16b91d98dda",
+      "gnn.py": "464fda06308325db945cdae051976044df54997c360ade3cdb0e433e126ab422",
+      "reference_train.py": "e8e278d2a5efebf3984bba94d98c11bad55a545852963edc06fd1f4ec2b0deb2",
+      "compare_runs.py": "dcdc42d17ae286bada5b9ff196818b34df8ee7bea029d897fcedd7a3e0e59278",
+      "compare_three.py": "488c67054c0a793b79dd72df68f199721e4d165ca3a08279fbd08c9a3b352b20"
+    },
+    "selected_epoch": 8,
+    "encoder_sha256": "b42fa9dabc5e3a1885be03664357b3f2eaa9cac6fcd22068ee4f3d51f3b1f5e2"
+  },
+  "M3": {
+    "seed": 20260926,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "batch": {
+      "max_batch_size": 16,
+      "max_padded_tokens": 2048,
+      "singleton_above": 768
+    },
+    "offset_epoch": 0,
+    "arm": "graph",
+    "event_loss_weights": {
+      "occurrence": 1.0,
+      "last_value": 0.25,
+      "abnormal_proportion": 0.25
+    },
+    "mortality_weight": 0.1,
+    "initialization": "all model weights and all heads initialized from the seed; empty AdamW state",
+    "selection": "minimum fixed validation_event_loss; earliest on ties",
+    "validation_seed": 20260926,
+    "checkpoint_interval": 512,
+    "epochs": 10,
+    "scaling_sha256": "49b0afc458f6e4e879ee25b2e2823a4120ae2a0476abc33b2bf8de61b54c0a65",
+    "directory": "organ_graph_transformer_scratch_600h",
+    "original_source_sha256": {
+      "train_scratch.py": "b39b93091ba37ba64f66e7e952d82180b74c9043d77009b9d5101bcdbb2e2dc7",
+      "estimate_scaling.py": "a6384112a469323801363c913b7a0fd724c6b529eee64e4a3bda178b67793378",
+      "periodic_view.py": "988cdd0d6d6b40dbd5113c259a2dea0f617ab8b2289c8f9a117abfcdf3648d7d",
+      "aux_train.py": "d90b557a806d885991e21a8f1306a66bebed4f00c79ab9640825a16b91d98dda",
+      "gnn.py": "464fda06308325db945cdae051976044df54997c360ade3cdb0e433e126ab422",
+      "reference_train.py": "e8e278d2a5efebf3984bba94d98c11bad55a545852963edc06fd1f4ec2b0deb2"
+    },
+    "selected_epoch": 8,
+    "encoder_sha256": "2086f7d0d917a08453e5a56fdac9d782a163bc3b3e3fe33492b1c84bcf828a01"
+  }
+}

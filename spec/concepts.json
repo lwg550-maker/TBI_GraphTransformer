@@ -1,0 +1,190 @@
+{
+  "obs:albumin:g/dL": {
+    "group": "lab",
+    "unit": "g/dL"
+  },
+  "obs:alt:IU/L": {
+    "group": "lab",
+    "unit": "IU/L"
+  },
+  "obs:anion_gap:mEq/L": {
+    "group": "lab",
+    "unit": "mEq/L"
+  },
+  "obs:aptt:s": {
+    "group": "lab",
+    "unit": "s"
+  },
+  "obs:ast:IU/L": {
+    "group": "lab",
+    "unit": "IU/L"
+  },
+  "obs:bicarbonate:mEq/L": {
+    "group": "lab",
+    "unit": "mEq/L"
+  },
+  "obs:bilirubin_total:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:bun:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:calcium:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:chloride:mEq/L": {
+    "group": "lab",
+    "unit": "mEq/L"
+  },
+  "obs:creatinine:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:dbp:mmHg": {
+    "group": "vital",
+    "unit": "mmHg"
+  },
+  "obs:fio2:%": {
+    "group": "resp",
+    "unit": "%"
+  },
+  "obs:gcs_eye:score": {
+    "group": "gcs",
+    "unit": "score"
+  },
+  "obs:gcs_motor:score": {
+    "group": "gcs",
+    "unit": "score"
+  },
+  "obs:gcs_verbal:score": {
+    "group": "gcs",
+    "unit": "score"
+  },
+  "obs:glucose:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:heart_rate:bpm": {
+    "group": "vital",
+    "unit": "bpm"
+  },
+  "obs:hematocrit:%": {
+    "group": "lab",
+    "unit": "%"
+  },
+  "obs:hemoglobin:g/dL": {
+    "group": "lab",
+    "unit": "g/dL"
+  },
+  "obs:inr:ratio": {
+    "group": "lab",
+    "unit": "ratio"
+  },
+  "obs:lactate:mmol/L": {
+    "group": "lab",
+    "unit": "mmol/L"
+  },
+  "obs:magnesium:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:map:mmHg": {
+    "group": "vital",
+    "unit": "mmHg"
+  },
+  "obs:paco2:mmHg": {
+    "group": "lab",
+    "unit": "mmHg"
+  },
+  "obs:pao2:mmHg": {
+    "group": "lab",
+    "unit": "mmHg"
+  },
+  "obs:peep:cmH2O": {
+    "group": "resp",
+    "unit": "cmH2O"
+  },
+  "obs:ph:pH": {
+    "group": "lab",
+    "unit": "pH"
+  },
+  "obs:phosphate:mg/dL": {
+    "group": "lab",
+    "unit": "mg/dL"
+  },
+  "obs:platelet:K/uL": {
+    "group": "lab",
+    "unit": "K/uL"
+  },
+  "obs:potassium:mEq/L": {
+    "group": "lab",
+    "unit": "mEq/L"
+  },
+  "obs:respiratory_rate:/min": {
+    "group": "vital",
+    "unit": "/min"
+  },
+  "obs:respiratory_rate_total:/min": {
+    "group": "resp",
+    "unit": "/min"
+  },
+  "obs:sbp:mmHg": {
+    "group": "vital",
+    "unit": "mmHg"
+  },
+  "obs:sodium:mEq/L": {
+    "group": "lab",
+    "unit": "mEq/L"
+  },
+  "obs:spo2:%": {
+    "group": "vital",
+    "unit": "%"
+  },
+  "obs:temperature_c:°C": {
+    "group": "vital",
+    "unit": "°C"
+  },
+  "obs:tidal_volume:mL": {
+    "group": "resp",
+    "unit": "mL"
+  },
+  "obs:urine_output:mL": {
+    "group": "urine",
+    "unit": "mL"
+  },
+  "obs:wbc:K/uL": {
+    "group": "lab",
+    "unit": "K/uL"
+  },
+  "procedure:extubation": {
+    "group": "expanded",
+    "unit": ""
+  },
+  "procedure:intubation": {
+    "group": "expanded",
+    "unit": ""
+  },
+  "procedure:invasive_ventilation_order:start": {
+    "group": "expanded",
+    "unit": ""
+  },
+  "procedure:invasive_ventilation_order:stop": {
+    "group": "expanded",
+    "unit": ""
+  },
+  "therapy:antiepileptic_any:dose_unquantified": {
+    "group": "expanded",
+    "unit": ""
+  },
+  "therapy:osmotherapy_any:dose:mL": {
+    "group": "expanded",
+    "unit": "mL"
+  },
+  "therapy:transfusion_any:dose:mL": {
+    "group": "expanded",
+    "unit": "mL"
+  }
+}

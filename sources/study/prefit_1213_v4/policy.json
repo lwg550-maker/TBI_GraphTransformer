@@ -1,0 +1,204 @@
+{
+  "version": "prefit_1213_v4",
+  "plan": {
+    "path": "研究计划_修订稿.md",
+    "sha256": "5de95ac91e56d4cbc4cf9d365a3957cbf7569865151699018697cf103609944f"
+  },
+  "source": {
+    "path": "gcs_1213/analysis_manifest.json",
+    "sha256": "0242b6050ad30658aaf2ee847e29c72d8c0ff1a265fdd045eb9195885a9b3fbf"
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit_learn": "1.9.0"
+  },
+  "landmark_hours": [
+    24,
+    12
+  ],
+  "model_ids": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "variants": [
+    "formal",
+    "nursing_only"
+  ],
+  "first_round_variant": "formal",
+  "continuous_preprocessing": {
+    "missing": "training_fold_median",
+    "standardization": "mean_and_population_sd_after_imputation",
+    "constant_scale": 1,
+    "keep_fields_unscaled": [
+      "sex",
+      "missing_indicators"
+    ],
+    "flags": [
+      0,
+      1
+    ],
+    "sex": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "risk_head": {
+    "C": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "solver": "lbfgs",
+    "max_iter": 20000,
+    "tol": 1e-08
+  },
+  "folds": {
+    "variable": "hospital_id",
+    "seed": 20261206,
+    "outer": 5,
+    "calibration": 4,
+    "tuning": 4
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261207
+  },
+  "advancement": {
+    "brier_delta_max": -0.002,
+    "overall_tolerance": 0.03,
+    "local_tolerance": 0.05,
+    "local_probability": 0.2,
+    "local_neighbourhood": [
+      0.175,
+      0.225
+    ],
+    "spline_knot_quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "local_support_quantiles": [
+      0.05,
+      0.95
+    ]
+  },
+  "quartiles": {
+    "probabilities": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "method": "linear",
+    "ties": "lower"
+  },
+  "expected": {
+    "eicu": {
+      "12": {
+        "n": 3828,
+        "known": 3786,
+        "death": 442,
+        "hospitals": 130,
+        "known_hospitals": 129
+      },
+      "24": {
+        "n": 3023,
+        "known": 2990,
+        "death": 358,
+        "hospitals": 118,
+        "known_hospitals": 117
+      }
+    },
+    "mimic": {
+      "12": {
+        "n": 2881,
+        "known": 2876,
+        "death": 374
+      },
+      "24": {
+        "n": 2290,
+        "known": 2286,
+        "death": 306
+      }
+    }
+  },
+  "expected_expansion": {
+    "eicu": {
+      "n_events": 1362,
+      "n_with_record": 531,
+      "known_with_record": 526,
+      "hospitals_with_record": 58
+    },
+    "mimic": {
+      "n_events": 1016,
+      "n_with_record": 495,
+      "known_with_record": 494,
+      "hospitals_with_record": 1
+    }
+  },
+  "shared_event_count": 40,
+  "expanded_markers": [
+    "procedure:intubation",
+    "procedure:extubation",
+    "procedure:invasive_ventilation_order:start",
+    "procedure:invasive_ventilation_order:stop",
+    "therapy:antiepileptic_any:dose_unquantified",
+    "therapy:osmotherapy_any:dose:mL",
+    "therapy:transfusion_any:dose:mL"
+  ],
+  "reuse_data": {
+    "path": "prefit_1213/checks/data_receipt.json",
+    "sha256": "2ef10a6b776dbe34eaa6ca84983b31cef0078b8f4e6dc7902b470d42c4e688a6"
+  },
+  "selection": {
+    "method": "same_eicu_oof_patients",
+    "normal_ties": [
+      "brier_min",
+      "auroc_max",
+      "abs_overall_min",
+      "abs_local_min_if_all_estimable"
+    ],
+    "fallback": "prefer_local_only_then_minimum_absolute_bias_then_brier_then_auroc",
+    "tie_seed": 20261207,
+    "tie_method": "python_random_choice_sorted_ids"
+  },
+  "inheritance": {
+    "from_hours": 24,
+    "to_hours": 12,
+    "input_versions": [
+      "shared",
+      "expanded"
+    ]
+  },
+  "dca": {
+    "display_primary": {
+      "database": "mimic",
+      "hour": 24
+    },
+    "threshold_start_pct": 5,
+    "threshold_end_pct": 30,
+    "step_pct": 1,
+    "report_pct": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "position": "exploratory",
+    "rule": "at_or_above",
+    "bootstrap": {
+      "replicates": 2000,
+      "seed": 20261207
+    }
+  }
+}

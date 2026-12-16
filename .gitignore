@@ -221,3 +221,57 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep study data, private working files and model artifacts out of source control.
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.onnx
+*.npy
+*.npz
+*.safetensors
+*.bin
+*.zip
+*.tar
+*.gz
+*.7z
+*.csv
+*.tsv
+*.feather
+*.parquet
+*.xlsx
+*.jsonl
+*.json
+*.rds
+*.sqlite*
+*.db
+*.dta
+*.sav
+*.arrow
+*.log
+*.pem
+*.key
+*.ini
+*.env
+*.docx
+*.pdf
+*.tiff
+*.svg
+*.png
+*.pgpass
+.Renviron
+raw/
+data/
+private/
+private_*/
+cache/
+artifacts/
+predictions/
+credentials/
+restricted/
+Controlled_Access/
+**/reports/
+**/runs/
+# Tracked code, schemas, mapping tables and synthetic examples remain versioned.

@@ -1,0 +1,821 @@
+[
+  {
+    "name": "age",
+    "group": "demographics",
+    "missing_indicator": false
+  },
+  {
+    "name": "sex",
+    "group": "demographics",
+    "missing_indicator": false
+  },
+  {
+    "name": "dbp_recent_last",
+    "group": "vital",
+    "concept": "obs:dbp:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "heart_rate_recent_last",
+    "group": "vital",
+    "concept": "obs:heart_rate:bpm",
+    "missing_indicator": false
+  },
+  {
+    "name": "map_recent_last",
+    "group": "vital",
+    "concept": "obs:map:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "respiratory_rate_recent_last",
+    "group": "vital",
+    "concept": "obs:respiratory_rate:/min",
+    "missing_indicator": false
+  },
+  {
+    "name": "sbp_recent_last",
+    "group": "vital",
+    "concept": "obs:sbp:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "spo2_recent_last",
+    "group": "vital",
+    "concept": "obs:spo2:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "temperature_c_recent_last",
+    "group": "vital",
+    "concept": "obs:temperature_c:°C",
+    "missing_indicator": false
+  },
+  {
+    "name": "albumin_recent_last",
+    "group": "lab",
+    "concept": "obs:albumin:g/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "alt_recent_last",
+    "group": "lab",
+    "concept": "obs:alt:IU/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "anion_gap_recent_last",
+    "group": "lab",
+    "concept": "obs:anion_gap:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "aptt_recent_last",
+    "group": "lab",
+    "concept": "obs:aptt:s",
+    "missing_indicator": false
+  },
+  {
+    "name": "ast_recent_last",
+    "group": "lab",
+    "concept": "obs:ast:IU/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "bicarbonate_recent_last",
+    "group": "lab",
+    "concept": "obs:bicarbonate:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "bilirubin_total_recent_last",
+    "group": "lab",
+    "concept": "obs:bilirubin_total:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "bun_recent_last",
+    "group": "lab",
+    "concept": "obs:bun:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "calcium_recent_last",
+    "group": "lab",
+    "concept": "obs:calcium:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "chloride_recent_last",
+    "group": "lab",
+    "concept": "obs:chloride:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "creatinine_recent_last",
+    "group": "lab",
+    "concept": "obs:creatinine:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "glucose_recent_last",
+    "group": "lab",
+    "concept": "obs:glucose:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "hematocrit_recent_last",
+    "group": "lab",
+    "concept": "obs:hematocrit:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "hemoglobin_recent_last",
+    "group": "lab",
+    "concept": "obs:hemoglobin:g/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "inr_recent_last",
+    "group": "lab",
+    "concept": "obs:inr:ratio",
+    "missing_indicator": false
+  },
+  {
+    "name": "lactate_recent_last",
+    "group": "lab",
+    "concept": "obs:lactate:mmol/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "magnesium_recent_last",
+    "group": "lab",
+    "concept": "obs:magnesium:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "paco2_recent_last",
+    "group": "lab",
+    "concept": "obs:paco2:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "pao2_recent_last",
+    "group": "lab",
+    "concept": "obs:pao2:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "ph_recent_last",
+    "group": "lab",
+    "concept": "obs:ph:pH",
+    "missing_indicator": false
+  },
+  {
+    "name": "phosphate_recent_last",
+    "group": "lab",
+    "concept": "obs:phosphate:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "platelet_recent_last",
+    "group": "lab",
+    "concept": "obs:platelet:K/uL",
+    "missing_indicator": false
+  },
+  {
+    "name": "potassium_recent_last",
+    "group": "lab",
+    "concept": "obs:potassium:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "sodium_recent_last",
+    "group": "lab",
+    "concept": "obs:sodium:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "wbc_recent_last",
+    "group": "lab",
+    "concept": "obs:wbc:K/uL",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_eye_first_0_6h",
+    "group": "gcs",
+    "concept": "obs:gcs_eye:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_motor_first_0_6h",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_verbal_first_0_6h",
+    "group": "gcs",
+    "concept": "obs:gcs_verbal:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "fio2_recent_last",
+    "group": "resp",
+    "concept": "obs:fio2:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "peep_recent_last",
+    "group": "resp",
+    "concept": "obs:peep:cmH2O",
+    "missing_indicator": false
+  },
+  {
+    "name": "respiratory_rate_total_recent_last",
+    "group": "resp",
+    "concept": "obs:respiratory_rate_total:/min",
+    "missing_indicator": false
+  },
+  {
+    "name": "tidal_volume_recent_last",
+    "group": "resp",
+    "concept": "obs:tidal_volume:mL",
+    "missing_indicator": false
+  },
+  {
+    "name": "urine_output_sum_ml",
+    "group": "urine",
+    "concept": "obs:urine_output:mL",
+    "missing_indicator": false
+  },
+  {
+    "name": "dbp_missing",
+    "group": "vital",
+    "concept": "obs:dbp:mmHg",
+    "missing_indicator": true,
+    "indicates_missing": "dbp_recent_last"
+  },
+  {
+    "name": "heart_rate_missing",
+    "group": "vital",
+    "concept": "obs:heart_rate:bpm",
+    "missing_indicator": true,
+    "indicates_missing": "heart_rate_recent_last"
+  },
+  {
+    "name": "map_missing",
+    "group": "vital",
+    "concept": "obs:map:mmHg",
+    "missing_indicator": true,
+    "indicates_missing": "map_recent_last"
+  },
+  {
+    "name": "respiratory_rate_missing",
+    "group": "vital",
+    "concept": "obs:respiratory_rate:/min",
+    "missing_indicator": true,
+    "indicates_missing": "respiratory_rate_recent_last"
+  },
+  {
+    "name": "sbp_missing",
+    "group": "vital",
+    "concept": "obs:sbp:mmHg",
+    "missing_indicator": true,
+    "indicates_missing": "sbp_recent_last"
+  },
+  {
+    "name": "spo2_missing",
+    "group": "vital",
+    "concept": "obs:spo2:%",
+    "missing_indicator": true,
+    "indicates_missing": "spo2_recent_last"
+  },
+  {
+    "name": "temperature_c_missing",
+    "group": "vital",
+    "concept": "obs:temperature_c:°C",
+    "missing_indicator": true,
+    "indicates_missing": "temperature_c_recent_last"
+  },
+  {
+    "name": "albumin_missing",
+    "group": "lab",
+    "concept": "obs:albumin:g/dL",
+    "missing_indicator": true,
+    "indicates_missing": "albumin_recent_last"
+  },
+  {
+    "name": "alt_missing",
+    "group": "lab",
+    "concept": "obs:alt:IU/L",
+    "missing_indicator": true,
+    "indicates_missing": "alt_recent_last"
+  },
+  {
+    "name": "anion_gap_missing",
+    "group": "lab",
+    "concept": "obs:anion_gap:mEq/L",
+    "missing_indicator": true,
+    "indicates_missing": "anion_gap_recent_last"
+  },
+  {
+    "name": "aptt_missing",
+    "group": "lab",
+    "concept": "obs:aptt:s",
+    "missing_indicator": true,
+    "indicates_missing": "aptt_recent_last"
+  },
+  {
+    "name": "ast_missing",
+    "group": "lab",
+    "concept": "obs:ast:IU/L",
+    "missing_indicator": true,
+    "indicates_missing": "ast_recent_last"
+  },
+  {
+    "name": "bicarbonate_missing",
+    "group": "lab",
+    "concept": "obs:bicarbonate:mEq/L",
+    "missing_indicator": true,
+    "indicates_missing": "bicarbonate_recent_last"
+  },
+  {
+    "name": "bilirubin_total_missing",
+    "group": "lab",
+    "concept": "obs:bilirubin_total:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "bilirubin_total_recent_last"
+  },
+  {
+    "name": "bun_missing",
+    "group": "lab",
+    "concept": "obs:bun:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "bun_recent_last"
+  },
+  {
+    "name": "calcium_missing",
+    "group": "lab",
+    "concept": "obs:calcium:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "calcium_recent_last"
+  },
+  {
+    "name": "chloride_missing",
+    "group": "lab",
+    "concept": "obs:chloride:mEq/L",
+    "missing_indicator": true,
+    "indicates_missing": "chloride_recent_last"
+  },
+  {
+    "name": "creatinine_missing",
+    "group": "lab",
+    "concept": "obs:creatinine:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "creatinine_recent_last"
+  },
+  {
+    "name": "glucose_missing",
+    "group": "lab",
+    "concept": "obs:glucose:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "glucose_recent_last"
+  },
+  {
+    "name": "hematocrit_missing",
+    "group": "lab",
+    "concept": "obs:hematocrit:%",
+    "missing_indicator": true,
+    "indicates_missing": "hematocrit_recent_last"
+  },
+  {
+    "name": "hemoglobin_missing",
+    "group": "lab",
+    "concept": "obs:hemoglobin:g/dL",
+    "missing_indicator": true,
+    "indicates_missing": "hemoglobin_recent_last"
+  },
+  {
+    "name": "inr_missing",
+    "group": "lab",
+    "concept": "obs:inr:ratio",
+    "missing_indicator": true,
+    "indicates_missing": "inr_recent_last"
+  },
+  {
+    "name": "lactate_missing",
+    "group": "lab",
+    "concept": "obs:lactate:mmol/L",
+    "missing_indicator": true,
+    "indicates_missing": "lactate_recent_last"
+  },
+  {
+    "name": "magnesium_missing",
+    "group": "lab",
+    "concept": "obs:magnesium:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "magnesium_recent_last"
+  },
+  {
+    "name": "paco2_missing",
+    "group": "lab",
+    "concept": "obs:paco2:mmHg",
+    "missing_indicator": true,
+    "indicates_missing": "paco2_recent_last"
+  },
+  {
+    "name": "pao2_missing",
+    "group": "lab",
+    "concept": "obs:pao2:mmHg",
+    "missing_indicator": true,
+    "indicates_missing": "pao2_recent_last"
+  },
+  {
+    "name": "ph_missing",
+    "group": "lab",
+    "concept": "obs:ph:pH",
+    "missing_indicator": true,
+    "indicates_missing": "ph_recent_last"
+  },
+  {
+    "name": "phosphate_missing",
+    "group": "lab",
+    "concept": "obs:phosphate:mg/dL",
+    "missing_indicator": true,
+    "indicates_missing": "phosphate_recent_last"
+  },
+  {
+    "name": "platelet_missing",
+    "group": "lab",
+    "concept": "obs:platelet:K/uL",
+    "missing_indicator": true,
+    "indicates_missing": "platelet_recent_last"
+  },
+  {
+    "name": "potassium_missing",
+    "group": "lab",
+    "concept": "obs:potassium:mEq/L",
+    "missing_indicator": true,
+    "indicates_missing": "potassium_recent_last"
+  },
+  {
+    "name": "sodium_missing",
+    "group": "lab",
+    "concept": "obs:sodium:mEq/L",
+    "missing_indicator": true,
+    "indicates_missing": "sodium_recent_last"
+  },
+  {
+    "name": "wbc_missing",
+    "group": "lab",
+    "concept": "obs:wbc:K/uL",
+    "missing_indicator": true,
+    "indicates_missing": "wbc_recent_last"
+  },
+  {
+    "name": "gcs_eye_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_eye:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_eye_first_0_6h"
+  },
+  {
+    "name": "gcs_motor_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_motor_first_0_6h"
+  },
+  {
+    "name": "gcs_verbal_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_verbal:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_verbal_first_0_6h"
+  },
+  {
+    "name": "fio2_missing",
+    "group": "resp",
+    "concept": "obs:fio2:%",
+    "missing_indicator": true,
+    "indicates_missing": "fio2_recent_last"
+  },
+  {
+    "name": "peep_missing",
+    "group": "resp",
+    "concept": "obs:peep:cmH2O",
+    "missing_indicator": true,
+    "indicates_missing": "peep_recent_last"
+  },
+  {
+    "name": "respiratory_rate_total_missing",
+    "group": "resp",
+    "concept": "obs:respiratory_rate_total:/min",
+    "missing_indicator": true,
+    "indicates_missing": "respiratory_rate_total_recent_last"
+  },
+  {
+    "name": "tidal_volume_missing",
+    "group": "resp",
+    "concept": "obs:tidal_volume:mL",
+    "missing_indicator": true,
+    "indicates_missing": "tidal_volume_recent_last"
+  },
+  {
+    "name": "urine_output_missing",
+    "group": "urine",
+    "concept": "obs:urine_output:mL",
+    "missing_indicator": true,
+    "indicates_missing": "urine_output_sum_ml"
+  },
+  {
+    "name": "dbp_hourly_median",
+    "group": "vital",
+    "concept": "obs:dbp:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "heart_rate_hourly_median",
+    "group": "vital",
+    "concept": "obs:heart_rate:bpm",
+    "missing_indicator": false
+  },
+  {
+    "name": "map_hourly_median",
+    "group": "vital",
+    "concept": "obs:map:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "respiratory_rate_hourly_median",
+    "group": "vital",
+    "concept": "obs:respiratory_rate:/min",
+    "missing_indicator": false
+  },
+  {
+    "name": "sbp_hourly_median",
+    "group": "vital",
+    "concept": "obs:sbp:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "spo2_hourly_median",
+    "group": "vital",
+    "concept": "obs:spo2:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "temperature_c_hourly_median",
+    "group": "vital",
+    "concept": "obs:temperature_c:°C",
+    "missing_indicator": false
+  },
+  {
+    "name": "albumin_median",
+    "group": "lab",
+    "concept": "obs:albumin:g/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "alt_median",
+    "group": "lab",
+    "concept": "obs:alt:IU/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "anion_gap_median",
+    "group": "lab",
+    "concept": "obs:anion_gap:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "aptt_median",
+    "group": "lab",
+    "concept": "obs:aptt:s",
+    "missing_indicator": false
+  },
+  {
+    "name": "ast_median",
+    "group": "lab",
+    "concept": "obs:ast:IU/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "bicarbonate_median",
+    "group": "lab",
+    "concept": "obs:bicarbonate:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "bilirubin_total_median",
+    "group": "lab",
+    "concept": "obs:bilirubin_total:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "bun_median",
+    "group": "lab",
+    "concept": "obs:bun:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "calcium_median",
+    "group": "lab",
+    "concept": "obs:calcium:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "chloride_median",
+    "group": "lab",
+    "concept": "obs:chloride:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "creatinine_median",
+    "group": "lab",
+    "concept": "obs:creatinine:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "glucose_median",
+    "group": "lab",
+    "concept": "obs:glucose:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "hematocrit_median",
+    "group": "lab",
+    "concept": "obs:hematocrit:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "hemoglobin_median",
+    "group": "lab",
+    "concept": "obs:hemoglobin:g/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "inr_median",
+    "group": "lab",
+    "concept": "obs:inr:ratio",
+    "missing_indicator": false
+  },
+  {
+    "name": "lactate_median",
+    "group": "lab",
+    "concept": "obs:lactate:mmol/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "magnesium_median",
+    "group": "lab",
+    "concept": "obs:magnesium:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "paco2_median",
+    "group": "lab",
+    "concept": "obs:paco2:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "pao2_median",
+    "group": "lab",
+    "concept": "obs:pao2:mmHg",
+    "missing_indicator": false
+  },
+  {
+    "name": "ph_median",
+    "group": "lab",
+    "concept": "obs:ph:pH",
+    "missing_indicator": false
+  },
+  {
+    "name": "phosphate_median",
+    "group": "lab",
+    "concept": "obs:phosphate:mg/dL",
+    "missing_indicator": false
+  },
+  {
+    "name": "platelet_median",
+    "group": "lab",
+    "concept": "obs:platelet:K/uL",
+    "missing_indicator": false
+  },
+  {
+    "name": "potassium_median",
+    "group": "lab",
+    "concept": "obs:potassium:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "sodium_median",
+    "group": "lab",
+    "concept": "obs:sodium:mEq/L",
+    "missing_indicator": false
+  },
+  {
+    "name": "wbc_median",
+    "group": "lab",
+    "concept": "obs:wbc:K/uL",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_eye_minimum",
+    "group": "gcs",
+    "concept": "obs:gcs_eye:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_motor_minimum",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_verbal_minimum",
+    "group": "gcs",
+    "concept": "obs:gcs_verbal:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "fio2_median",
+    "group": "resp",
+    "concept": "obs:fio2:%",
+    "missing_indicator": false
+  },
+  {
+    "name": "peep_median",
+    "group": "resp",
+    "concept": "obs:peep:cmH2O",
+    "missing_indicator": false
+  },
+  {
+    "name": "respiratory_rate_total_median",
+    "group": "resp",
+    "concept": "obs:respiratory_rate_total:/min",
+    "missing_indicator": false
+  },
+  {
+    "name": "tidal_volume_median",
+    "group": "resp",
+    "concept": "obs:tidal_volume:mL",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_motor_first_0_6h_hours_ago",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_eye_recent_last",
+    "group": "gcs",
+    "concept": "obs:gcs_eye:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_eye_recent_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_eye:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_eye_recent_last"
+  },
+  {
+    "name": "gcs_motor_recent_last",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_motor_recent_hours_ago",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": false,
+    "unit": "hours"
+  },
+  {
+    "name": "gcs_motor_recent_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_motor:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_motor_recent_last",
+    "also_indicates_missing": [
+      "gcs_motor_recent_hours_ago"
+    ]
+  },
+  {
+    "name": "gcs_verbal_recent_last",
+    "group": "gcs",
+    "concept": "obs:gcs_verbal:score",
+    "missing_indicator": false
+  },
+  {
+    "name": "gcs_verbal_recent_missing",
+    "group": "gcs",
+    "concept": "obs:gcs_verbal:score",
+    "missing_indicator": true,
+    "indicates_missing": "gcs_verbal_recent_last"
+  }
+]

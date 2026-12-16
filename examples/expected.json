@@ -1,0 +1,19 @@
+{
+  "12": {
+    "landmark_h": 12,
+    "M0/shared": 0.12128383011117916,
+    "M3/shared": 0.09787355326076405,
+    "encoder_events": 3,
+    "M3_shared_Q": 3,
+    "head_only_zero_vector": 0.39200228693094624
+  },
+  "24": {
+    "landmark_h": 24,
+    "M0/shared": 0.124825338020849,
+    "M3/shared": 0.1411202569277142,
+    "encoder_events": 3,
+    "M3_shared_Q": 4,
+    "head_only_zero_vector": 0.5268023767089384,
+    "M3/expanded": 0.2496362464513608
+  }
+}

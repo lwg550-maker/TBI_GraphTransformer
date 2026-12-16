@@ -1,0 +1,35 @@
+{
+  "landmark_h": 24,
+  "age": 60,
+  "sex": 0,
+  "events": [
+    {
+      "concept": "obs:gcs_motor:score",
+      "occurred_s": 64800,
+      "recorded_s": 65400,
+      "value": 4,
+      "source": "nurseCharting"
+    },
+    {
+      "concept": "obs:gcs_eye:score",
+      "occurred_s": 66600,
+      "recorded_s": 66600,
+      "value": 3,
+      "source": "physicalExam"
+    },
+    {
+      "concept": "obs:sbp:mmHg",
+      "occurred_s": 81000,
+      "recorded_s": 81300,
+      "value": 125,
+      "source": "nurseCharting"
+    },
+    {
+      "concept": "procedure:intubation",
+      "occurred_s": 76200,
+      "recorded_s": 76260,
+      "source": "note",
+      "value": null
+    }
+  ]
+}
